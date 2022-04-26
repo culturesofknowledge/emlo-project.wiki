@@ -1,1 +1,1 @@
-This page will document our upcoming releases
+This page will document upcoming releases.
