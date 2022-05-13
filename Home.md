@@ -4,4 +4,4 @@ Welcome to the EMLO development project wiki!
 
 [Meetings Schedule](Meetings-Schedule)
 
-[Documents](Documents)
+[List of Documents](List-of-Documents)
