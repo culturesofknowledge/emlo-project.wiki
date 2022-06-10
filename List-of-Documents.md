@@ -53,11 +53,7 @@ All of the documents listed here are in the [EMLO google drive](https://drive.go
 
    There is a [project board]() where the work is assigned and progress is monitored
 
-   [Detailed gantt chart](https://drive.google.com/file/d/1omuH7TPECcV0Zoa1U0k6gvqWlg1HuuJf/view?usp=sharing) listing all of the work and the timelines
-
-   [Overview Gantt chart](https://drive.google.com/file/d/17Om8Ozs4EkfEYVuoIO06R2qMDwh5u9U9/view?usp=sharing) listing the top level tasks
-   
-   The Gantt charts will be updated every two weeks, following progress from our sprint.
+   The wiki page [EMLO edit development progress](https://github.com/culturesofknowledge/emlo-project/wiki/EMLO-Edit-development-project-progress) tracks project progress using Gantt charts. <br/>The Gantt charts will be updated every two weeks, following progress from our sprint.
 
 
 **Note:** 
