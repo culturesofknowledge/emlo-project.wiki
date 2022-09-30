@@ -35,7 +35,7 @@ All of the documents listed here are in the [EMLO google drive](https://drive.go
 
      2. [EMLO front features and specification](https://docs.google.com/document/d/1gaJOSd5ZBZZfan4dgVEj2I381XdeqQ8W_yfWOuwll0U/edit?usp=sharing)
 
-        Document listing the features and specifications required for an upgraded EMLO user interface. This document is a work in progress. The features are mostly based on the [current EMLO user interface](http://emlo.bodleian.ox.ac.uk/).
+        Document listing the features and specifications required for an upgraded EMLO user interface. This document is a work in progress. The features are mostly based on the [current EMLO user interface](http://emlo.bodleian.ox.ac.uk/) and the desired improvements from Howard and Miranda detailed in this [document](https://docs.google.com/document/d/10txRsZMdfiDKWe-ynY0tNHqJvWB_HE1g/edit?usp=sharing&ouid=106307778637972491763&rtpof=true&sd=true)
 
      3. Uploader library
 
