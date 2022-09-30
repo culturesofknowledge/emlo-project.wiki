@@ -20,7 +20,7 @@ The current phase (phase 2) of the EMLO work is to upgrade EMLO edit, based on t
 | ---------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | 2022-05-14 | [Detailed gantt chart - 15 May](https://drive.google.com/file/d/1omuH7TPECcV0Zoa1U0k6gvqWlg1HuuJf/view?usp=sharing) | [Overview Gantt chart - 15 May](https://drive.google.com/file/d/17Om8Ozs4EkfEYVuoIO06R2qMDwh5u9U9/view?usp=sharing) |
 | 2022-06-10 | [Detailed gantt chart - 10 Jun](https://drive.google.com/file/d/1wbQ-BB1hz7rzCBlr9ZlPQknIZgT5c7Fz/view?usp=sharing) | [Overview gantt chart - 10 Jun](https://drive.google.com/file/d/1gXLK-43lXekRCbOYQuGUVGYFX32QgiFK/view?usp=sharing) |
-| 2022-06-10 | [Detailed gantt chart - 15 Sep](https://github.com/culturesofknowledge/emlo-project/files/9682653/EmloEditUpgrade-DetailedGantt-2022-09-15.pdf) | [Overview gantt chart - 15 Sep](https://github.com/culturesofknowledge/emlo-project/files/9682655/EMLOEditUpgrade-OverviewGantt-2022-09-15.pdf) |
+| 2022-09-15 | [Detailed gantt chart - 15 Sep](https://github.com/culturesofknowledge/emlo-project/files/9682653/EmloEditUpgrade-DetailedGantt-2022-09-15.pdf) | [Overview gantt chart - 15 Sep](https://github.com/culturesofknowledge/emlo-project/files/9682655/EMLOEditUpgrade-OverviewGantt-2022-09-15.pdf) |
 
 
 
