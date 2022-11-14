@@ -1,5 +1,4 @@
 # EMLO Edit feedback
-## General feedback
 
 - [ ] EMLO-Edit-New doesn’t mention EMLO, or explain it is EMLO-Edit, or show the EMLO Edit logo. 
 - [ ] We need the ability to open (*edit form*) in new tabs (e.g. edit person/place) so we can refer alongside to the original search result list - From search, view...
