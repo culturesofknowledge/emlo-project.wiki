@@ -37,6 +37,6 @@ Kindly sent by Howard, an aide memoire and timetable for the sequence of events 
     - [ ] Work to be done by CL
     - [ ] CL to prepare estimate and schedule for this work
 
-  John indicated that the week of Feb6th would be a good week. The following week is half term, and would not be available. I sent an email on Jan 27th. Perhaps, we can discuss this during the EMLO meeting on Feb 10th.
+  John indicated that the week of Feb 6th would be a good week. The following week is half term, and John would not be available. I sent an email on Jan 27th. Perhaps, we can discuss this during the EMLO meeting on Feb 10th.
 
 
