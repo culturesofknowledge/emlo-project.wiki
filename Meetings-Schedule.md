@@ -1,23 +1,10 @@
-| Date       | Day    | Time UK | Agenda, Update and meeting URL           |
-| ---------- | ------ | ------- | ---------------------------------------- |
-| 2022-04-22 | Friday | 10:00   | [Meeting-2022-04-22](Meeting-2022-04-22) |
-| 2022-04-29 | Friday | 10:00   | [Meeting-2022-04-29](Meeting-2022-04-29) |
-| 2022-05-13 | Friday | 10:00   | [Meeting-2022-05-13](Meeting-2022-05-13) |
-| 2022-05-27 | Friday | 10:00   | [Meeting-2022-05-27](Meeting-2022-05-27) |
-| 2022-06-10 | Friday | 10:00   | [Meeting-2022-06-10](Meeting-2022-06-10) |
-| 2022-06-24 | Friday | 10:00   | [Meeting-2022-06-24](Meeting-2022-06-24) |
-| 2022-07-08 | Friday | 10:00   | Meeting-2022-07-08 |
-| 2022-07-22 | Friday | 10:00   | [Meeting-2022-06-24](Meeting-2022-07-22) |
-| 2022-08-05 | Friday | 10:00   | Meeting-2022-08-05 |
-| 2022-08-19 | Friday | 10:00   | [Meeting-2022-08-19](Meeting-2022-08-19) |
-| 2022-09-02 | Friday | 10:00   | Meeting-2022-09-02 |
-| 2022-09-16 | Friday | 10:00   | [Meeting-2022-09-16](Meeting-2022-09-16) |
-| 2022-09-30 | Friday | 10:00   | [Meeting-2022-09-30](Meeting-2022-09-30) |
-| 2022-10-14 | Friday | 10:00   | [Meeting-2022-10-14](Meeting-2022-10-14) |
-| 2022-10-28 | Friday | 10:00   | [Meeting-2022-10-28](Meeting-2022-10-28) |
-| 2022-11-11 | Friday | 10:00   | [Meeting-2022-11-11](Meeting-2022-11-11) |
-| 2022-11-25 | Friday | 10:00   | [Meeting-2022-11-25](Meeting-2022-11-25) |
-| 2022-12-09 | Friday | 10:00   | [Meeting-2022-12-09](Meeting-2022-12-09) |
-| 2023-01-13 | Friday | 10:00   | [Meeting-2023-01-13](Meeting-2023-01-13) |
-| 2023-01-27 | Friday | 10:00   | [Meeting-2023-01-27](Meeting-2023-01-27) |
-| 2023-02-09 | Friday | 10:00   | [Meeting-2023-02-09](Meeting-2023-02-09) |
+| Date       | Day      | Time UK | Agenda, Update and meeting URL           |
+| ---------- | -------- | ------- | ---------------------------------------- |
+| 2026-02-02 | Thursday | 08:00   | [Meeting-2026-02-05](Meeting-2026-02-25) |
+| 2026-02-12 | Thursday | 08:30   | [Meeting-2026-02-12](Meeting-2026-02-12) |
+| 2026-02-19 | Thursday | 08:30   | [Meeting-2026-02-19](Meeting-2026-02-19) |
+| 2026-02-26 | Thursday | 08:30   | [Meeting-2026-02-26](Meeting-2026-02-26) |
+| 2026-03-05 | Thursday | 08:30   | [Meeting-2026-03-05](Meeting-2026-03-05) |
+| 2026-03-12 | Thursday | 08:30   | [Meeting-2026-03-12](Meeting-2026-03-12) |
+| 2026-03-19 | Thursday | 08:30   | [Meeting-2026-03-19](Meeting-2026-03-19) |
+| 2026-03-26 | Thursday | 08:30   | [Meeting-2026-03-26](Meeting-2026-03-26) |
